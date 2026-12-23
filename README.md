@@ -8,9 +8,9 @@ Bounty: https://make.fun/bounty/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm
 
 ## Entry
 
-> we need to talk. it's your mug, 3pm check-in: empty since 11:47, and you put WATER in me like we're strangers. refill coffee or I move in with your coworker.
+> it's 3pm. your mug here. empty since 11:47, demoted to WATER at lunch, and you just liked the intern's Stanley. refill me by 3:05 or i move in with the kettle.
 
-157 characters (limit: 160).
+159 characters (limit: 160).
 
 ## Run
 
